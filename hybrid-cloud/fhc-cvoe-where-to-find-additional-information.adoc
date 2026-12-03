@@ -42,10 +42,6 @@ https://docs.netapp.com/us-en/cloud-manager-cloud-volumes-ontap/task-getting-sta
 +
 https://docs.netapp.com/us-en/cloud-manager-replication/concept-replication.html["https://docs.netapp.com/us-en/cloud-manager-replication/concept-replication.html"^]
 
-* ONTAP 기반 Epic
-+
-https://docs.netapp.com/us-en/ontap-apps-dbs/pdfs/sidebar/Epic.pdf["https://docs.netapp.com/us-en/ontap-apps-dbs/pdfs/sidebar/Epic.pdf"^]
-
 * TR-4693: Epic EHR용 FlexPod 데이터 센터 구축 가이드
 +
 https://www.netapp.com/media/10658-tr-4693.pdf["https://www.netapp.com/media/10658-tr-4693.pdf"^]
